@@ -1,6 +1,6 @@
 {
   "name": "dsh-second-opinion",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "跨会话「第二意见」：一个会话卡住时，把问题交给另一个独立会话单独思考，把方案拿回来。求助方在自己的工具调用里同步等顾问答完，答案作为工具结果直接返回——不需要唤醒闲置会话，也不冒充用户发言。A second opinion from an independent session when you are stuck.",
   "keywords": [
     "dsh",
