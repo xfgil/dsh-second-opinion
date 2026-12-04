@@ -42,7 +42,7 @@
     "node": ">=22"
   },
   "scripts": {
-    "test": "node test/selftest.mjs && node test/host-mock.mjs"
+    "test": "node test/selftest.mjs && node test/host-mock.mjs && node test/codex-backend.mjs"
   },
   "dsh": {
     "bundle": {

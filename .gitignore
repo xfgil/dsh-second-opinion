@@ -1,0 +1,15 @@
+# 临时备份（我改文件时留的 .bak-时间戳），不进历史
+*.bak-*
+*.bak
+
+# 依赖
+node_modules/
+
+# 编辑器 / 系统
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# 本地测试产物
+*.log
